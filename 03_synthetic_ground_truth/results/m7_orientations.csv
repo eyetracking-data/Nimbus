@@ -1,0 +1,41 @@
+kind,component,median_rho_dev,weight
+baseline,log PL,-0.521,-1.0
+baseline,log VM,-0.44,-1.0
+baseline,log VS,-0.397,-1.0
+baseline,retention,-0.476,-1.0
+baseline,entropy (fixed bins),-0.514,-1.0
+noise,log PL,-0.427,-1.0
+noise,log VM,-0.336,-1.0
+noise,log VS,-0.424,-1.0
+noise,retention,-0.451,-1.0
+noise,entropy (fixed bins),-0.373,-1.0
+spikes,log PL,-0.563,-1.0
+spikes,log VM,-0.535,-1.0
+spikes,log VS,-0.553,-1.0
+spikes,retention,-0.508,-1.0
+spikes,entropy (fixed bins),-0.376,-1.0
+blinks,log PL,-0.669,-1.0
+blinks,log VM,-0.554,-1.0
+blinks,log VS,-0.548,-1.0
+blinks,retention,-0.49,-1.0
+blinks,entropy (fixed bins),-0.44,-1.0
+trackloss,log PL,-0.614,-1.0
+trackloss,log VM,-0.566,-1.0
+trackloss,log VS,-0.541,-1.0
+trackloss,retention,-0.421,-1.0
+trackloss,entropy (fixed bins),-0.292,-1.0
+gaps,log PL,-0.573,-1.0
+gaps,log VM,-0.495,-1.0
+gaps,log VS,-0.436,-1.0
+gaps,retention,-0.454,-1.0
+gaps,entropy (fixed bins),-0.411,-1.0
+mixed,log PL,-0.578,-1.0
+mixed,log VM,-0.534,-1.0
+mixed,log VS,-0.541,-1.0
+mixed,retention,-0.474,-1.0
+mixed,entropy (fixed bins),-0.198,-1.0
+drift,log PL,-0.519,-1.0
+drift,log VM,-0.452,-1.0
+drift,log VS,-0.397,-1.0
+drift,retention,-0.453,-1.0
+drift,entropy (fixed bins),-0.51,-1.0

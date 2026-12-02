@@ -1,0 +1,3 @@
+# Exploratory, incomplete night run: not used in the journal's main controlled benchmark
+
+The user provided a second, incomplete full-length analysis, with 333 processed EyeT4Empathy recordings and no balanced representation of the other four datasets. The notebook and small summaries are retained here solely for transparent provenance. The large per-recording and metric-correlation files (~160 MB CSV combined) are **not** included in this Git repository. They are not needed for the 20×5 results and must not be pooled with them. The notebook here may require the excluded source files to execute; its saved outputs are archival.

@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite the article and the conference paper below, as well as the original eye-tracking datasets."
+title: "NIMBUS: Auditing Eye-Tracking Preprocessing Pipelines"
+type: software
+license: MIT
+authors:
+  - family-names: Landes
+    given-names: Jennifer
+    affiliation: "University of Regensburg"
+  - family-names: Klettke
+    given-names: Meike
+    affiliation: "University of Regensburg"
+repository-code: "https://github.com/eyetracking-data/Nimbus"
+keywords:
+  - eye tracking
+  - time-series preprocessing
+  - data quality
+references:
+  - type: conference-paper
+    title: "Auditing Eye-Tracking Preprocessing Pipelines Using Intrinsic Data Quality Metrics"
+    authors:
+      - family-names: Landes
+        given-names: Jennifer
+      - family-names: Klettke
+        given-names: Meike
+    collection-title: "Advances in Databases and Information Systems (ADBIS 2026)"
+    volume: 16937
+    start: 320
+    end: 336
+    year: 2027
+    publisher:
+      name: Springer
+    doi: "10.1007/978-3-032-39820-8_21"
+  - type: article
+    title: "Auditing Eye-Tracking Preprocessing Pipelines: Intrinsic Quality Metrics, Reconstruction Performance, and Perturbation Robustness"
+    authors:
+      - family-names: Landes
+        given-names: Jennifer
+      - family-names: Klettke
+        given-names: Meike
+    journal: "Information Systems"
+    status: submitted

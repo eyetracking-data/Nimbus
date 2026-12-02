@@ -1,0 +1,23 @@
+rank stability xy s=0.20 (dataset medians)
+state         combined  missing  noise  outliers
+dataset_code                                    
+d1               0.090    0.986  0.868    -0.086
+d2               0.667    0.961  0.923     0.586
+d5               0.116    0.966  0.687     0.030
+d6               0.164    0.948  0.913     0.183
+d7               0.146    0.968  0.964     0.212
+
+relative RMSE change xy s=0.20 (dataset medians of recording medians)
+state         combined  missing  noise  outliers
+dataset_code                                    
+d1               129.5     80.1   13.5      66.1
+d2                18.1     10.7    0.5       5.1
+d5               207.4    135.8   22.4      94.3
+d6                75.7     57.5    5.1      18.5
+d7                19.8     13.8    1.8      11.2
+
+P14<P15 baseline: 59, P15<P14: 39, tie: 2
+
+P14<P15 outliers: 6, P15<P14: 94, tie: 0
+
+max |RMSE(P07)-RMSE(P22)| under XY: 2.24e-11

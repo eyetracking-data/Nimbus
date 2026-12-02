@@ -1,0 +1,26 @@
+# Raw third-party gaze data: obtain separately, never commit
+data/raw/*
+02_reconstruction_benchmark/data/raw/*
+!02_reconstruction_benchmark/data/raw/README.md
+
+# Unpacked synthetic cases (recreated from results/cases.zip on first use)
+03_synthetic_ground_truth/results/cases/
+
+# Full experiment reruns
+02_reconstruction_benchmark/outputs_journal_3mask_20dateien/
+02_reconstruction_benchmark/outputs_journal/
+
+# Python, notebooks, editors, OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Output of select_pipelines.py
+01_intrinsic_audit/code/pipelines_25_reproduced.*

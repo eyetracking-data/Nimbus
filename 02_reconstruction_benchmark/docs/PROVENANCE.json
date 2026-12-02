@@ -1,0 +1,26 @@
+{
+  "archive_analysis_uploaded_sha256": "37effda99784b98063497a15ebf920a805a4f8f33ab67a3ac762cef99e526bc6",
+  "archive_secondary_uploaded_sha256": "3c675e1957bcfbc8a886614eae17d8d866887d46b6fd9142a00e9d9681cfc657",
+  "experiment_executed_notebook_source_sha256": "e93231e6fde199826598fbc5a245c9ffa29825ea8256b12eca2a06b56f4f0f12",
+  "analysis_publication_notebook_changes": [
+    "portable project-root search",
+    "display-output local-path redaction"
+  ],
+  "experiment_publication_notebook_changes": [
+    "replace hardcoded local raw-data path with NIMBUS_DATA_ROOT or data/raw",
+    "display-output local-path redaction",
+    "explanatory notebook header"
+  ],
+  "main_results_row_count": 97500,
+  "main_recordings": 100,
+  "main_metric_correlation_rows": 62400,
+  "max_abs_delta_entropy_plus_delta_kl": 7.549516567451064e-15,
+  "main_dataset_code_map": {
+    "d1": "EyeT4Empathy",
+    "d2": "Eye-Tracking Autism",
+    "d5": "ETDD70",
+    "d6": "Hollywood Gaze",
+    "d7": "Desktop Activities"
+  },
+  "disclaimer": "Source 100-recording results_long.csv and original raw gaze traces are not included; the archived analysis tables are preserved as provided."
+}

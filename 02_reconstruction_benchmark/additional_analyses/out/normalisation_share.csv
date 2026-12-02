@@ -1,0 +1,8 @@
+metric,within_recording_share_explained_by_norm
+delta_path_length,0.075
+delta_vel_mean,0.074
+delta_vel_std,0.076
+delta_sample_count,0.061
+delta_shannon_entropy,0.037
+delta_gini_coeff,0.929
+delta_lz_complexity,0.016

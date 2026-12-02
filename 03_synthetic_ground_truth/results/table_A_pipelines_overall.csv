@@ -1,0 +1,27 @@
+pid,mv,out,norm,filt,cap,RMSE (px),Accuracy error (px),Precision RMS-S2S (px),Saccade F1,Coverage,RMSE rank (median),Accuracy rank (median)
+P00,interp,none,none,none,no,42.758,6.098,23.647,0.361,1.0,,
+P01,delete,delete,robust,none,yes,41.941,6.026,23.461,0.362,0.922,4.0,3.5
+P02,delete,delete,zscore,FT,yes,43.657,6.739,14.048,0.442,0.922,6.0,16.0
+P03,delete,iforest,robust,BW,no,37.926,6.032,7.924,0.635,0.912,3.0,8.0
+P04,delete,iforest,zscore,FT,no,42.768,6.564,13.222,0.452,0.912,6.0,13.0
+P05,delete,winsorize,minmax,none,no,40.465,6.031,22.779,0.365,0.922,3.0,4.0
+P06,delete,zscore,zscore,BW,yes,36.728,6.169,7.491,0.639,0.922,3.0,9.0
+P07,knn,iforest,minmax,BW,yes,118.143,6.113,13.888,0.526,0.99,17.0,12.0
+P08,knn,winsorize,minmax,FT,no,121.947,6.928,19.474,0.363,1.0,21.0,19.5
+P09,knn,winsorize,robust,FT,yes,121.78,6.921,19.474,0.364,1.0,20.5,19.0
+P10,knn,winsorize,zscore,BW,no,119.626,6.355,14.849,0.526,1.0,15.0,13.0
+P11,knn,zscore,robust,FT,no,118.861,6.913,18.661,0.368,1.0,21.0,20.0
+P12,knn,zscore,robust,BW,no,116.368,6.34,13.938,0.527,1.0,15.0,13.0
+P13,locf,delete,minmax,FT,yes,54.123,6.793,14.285,0.441,1.0,10.5,16.0
+P14,locf,delete,minmax,BW,no,51.344,6.327,8.796,0.601,1.0,7.5,11.0
+P15,locf,delete,robust,BW,yes,50.466,6.282,8.675,0.607,1.0,7.0,10.0
+P16,locf,iforest,zscore,none,yes,49.961,5.883,23.241,0.359,0.99,7.0,3.0
+P17,locf,winsorize,zscore,FT,no,54.332,6.819,14.346,0.442,1.0,10.0,15.0
+P18,locf,zscore,minmax,FT,no,52.27,6.757,13.445,0.448,1.0,11.0,15.5
+P19,mean,delete,minmax,BW,yes,119.473,6.386,15.0,0.523,1.0,15.0,14.0
+P20,mean,iforest,minmax,FT,no,120.843,6.713,18.265,0.367,0.99,23.5,18.0
+P21,mean,iforest,robust,FT,yes,120.736,6.705,18.22,0.368,0.99,23.5,18.0
+P22,mean,iforest,zscore,BW,yes,118.143,6.113,13.888,0.526,0.99,17.0,12.0
+P23,mean,winsorize,robust,BW,yes,119.414,6.325,14.843,0.526,1.0,15.0,13.0
+P24,mean,zscore,robust,none,no,120.943,6.141,41.46,0.353,1.0,25.0,6.5
+P25,mean,zscore,zscore,FT,yes,118.637,6.818,18.523,0.37,1.0,21.0,19.0

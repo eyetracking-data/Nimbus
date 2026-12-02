@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the original NIMBUS publication and the eventual Information Systems article when using this benchmark."
+title: "NIMBUS: Controlled Eye-Tracking Preprocessing Benchmark (20x5)"
+type: software
+authors:
+  - family-names: Landes
+    given-names: Jennifer
+  - family-names: Klettke
+    given-names: Meike
+repository-code: "https://github.com/eyetracking-data/Nimbus"

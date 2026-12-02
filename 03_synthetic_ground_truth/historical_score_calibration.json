@@ -1,0 +1,33 @@
+{
+  "metric_names": [
+    "delta_path_length",
+    "delta_vel_std",
+    "delta_vel_mean",
+    "delta_sample_count",
+    "delta_shannon_entropy"
+  ],
+  "means": [
+    -7340534.829634749,
+    -141506.4321343833,
+    -8181.3397520126055,
+    -349.692118226601,
+    0.8279418628488775
+  ],
+  "sds": [
+    23466365.72838064,
+    829540.0452741559,
+    42828.18031919112,
+    1345.6152259990004,
+    0.6782857915950229
+  ],
+  "orientations": [
+    -1,
+    -1,
+    -1,
+    -1,
+    1
+  ],
+  "rows": 10150,
+  "standardization": "global z standardization on 10150 archived (recording,pipeline) rows, population sd (ddof=0); sample_count decrease rewarded in original score",
+  "source": "archived NIMBUS audit export 01_intrinsic_audit/results/results_full_eval/metrics_per_file_8metrics.csv"
+}

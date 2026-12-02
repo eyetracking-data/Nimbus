@@ -1,0 +1,401 @@
+dataset_code,file,outlier_stage,median_rank,min_rmse
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_11_trial_23.csv,delete,8.0,103.63174938188016
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_11_trial_23.csv,iforest,6.0,97.81610017553928
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_11_trial_23.csv,winsorize,15.0,105.0041912775746
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_11_trial_23.csv,zscore,11.0,84.24902402848215
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_11_trial_48.csv,delete,8.0,110.09491734645223
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_11_trial_48.csv,iforest,5.0,108.9278744948188
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_11_trial_48.csv,winsorize,13.0,112.94306793115643
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_11_trial_48.csv,zscore,11.0,105.1698944009824
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_17_trial_4.csv,delete,6.0,98.36167786751808
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_17_trial_4.csv,iforest,7.0,96.97879963481412
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_17_trial_4.csv,winsorize,15.0,105.35296048349991
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_17_trial_4.csv,zscore,11.0,77.17461365116328
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_21_trial_7.csv,delete,6.5,110.85941822714246
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_21_trial_7.csv,iforest,7.0,115.27278948243077
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_21_trial_7.csv,winsorize,13.0,117.36011984035083
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_21_trial_7.csv,zscore,11.0,113.4814445072714
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_29_trial_1.csv,delete,9.5,105.57660556561017
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_29_trial_1.csv,iforest,7.5,106.99758552089732
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_29_trial_1.csv,winsorize,15.0,114.04554931786684
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_29_trial_1.csv,zscore,3.0,81.58108238368962
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_35_trial_4.csv,delete,7.0,139.44076941003942
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_35_trial_4.csv,iforest,8.0,143.42283764910982
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_35_trial_4.csv,winsorize,15.0,147.437851586042
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_35_trial_4.csv,zscore,9.0,137.16991383687554
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_3_trial_14.csv,delete,8.5,138.32807320250797
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_3_trial_14.csv,iforest,6.0,137.40048548348034
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_3_trial_14.csv,winsorize,14.0,141.02878858630407
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_3_trial_14.csv,zscore,11.0,121.62873749220464
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_45_trial_0.csv,delete,8.25,93.31583763520288
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_45_trial_0.csv,iforest,6.0,95.17320803196202
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_45_trial_0.csv,winsorize,15.0,100.78675570050557
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_45_trial_0.csv,zscore,11.0,81.9667951277864
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_51_trial_3.csv,delete,7.5,100.11497972728468
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_51_trial_3.csv,iforest,9.0,106.07587532046428
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_51_trial_3.csv,winsorize,15.0,109.01356836612392
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_51_trial_3.csv,zscore,7.0,74.92798279332695
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_57_trial_5.csv,delete,8.0,110.57614068433874
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_57_trial_5.csv,iforest,4.0,106.60713805703118
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_57_trial_5.csv,winsorize,13.0,111.58748660010087
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_57_trial_5.csv,zscore,11.0,98.34649780348713
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_5_trial_22.csv,delete,6.75,102.26361282544345
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_5_trial_22.csv,iforest,7.0,102.77609172697431
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_5_trial_22.csv,winsorize,15.0,105.59201021504596
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_5_trial_22.csv,zscore,11.0,81.22132405075257
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_7_trial_25.csv,delete,6.25,93.07183783082876
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_7_trial_25.csv,iforest,5.5,104.15802599561164
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_7_trial_25.csv,winsorize,15.0,111.10309310641794
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_7_trial_25.csv,zscore,11.0,84.19231509909339
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_9_trial_2.csv,delete,5.5,111.80726092183076
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_9_trial_2.csv,iforest,7.0,124.17303981790036
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_9_trial_2.csv,winsorize,15.0,130.27548744462516
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_9_trial_2.csv,zscore,11.0,112.87565229572928
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_9_trial_9.csv,delete,6.0,104.80037186331543
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_9_trial_9.csv,iforest,7.0,113.6290973259846
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_9_trial_9.csv,winsorize,15.0,116.4709481158949
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_III_image_name_letter_card_participant_9_trial_9.csv,zscore,11.0,101.86974455337878
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_10_trial_0.csv,delete,9.0,86.94798594555697
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_10_trial_0.csv,iforest,6.0,85.0240529476048
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_10_trial_0.csv,winsorize,13.0,86.94798594555697
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_10_trial_0.csv,zscore,11.0,79.59634401070451
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_38_trial_0.csv,delete,13.5,64.03077685674268
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_38_trial_0.csv,iforest,6.0,59.963163041781215
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_38_trial_0.csv,winsorize,10.0,64.02009724126556
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_38_trial_0.csv,zscore,11.0,64.81175646106844
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_56_trial_0.csv,delete,7.0,92.03371753082835
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_56_trial_0.csv,iforest,7.0,96.5879415846044
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_56_trial_0.csv,winsorize,14.0,99.3038176786132
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_56_trial_0.csv,zscore,11.0,93.68239314251863
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_8_trial_2.csv,delete,12.5,79.24413903846256
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_8_trial_2.csv,iforest,6.0,74.69387468136783
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_8_trial_2.csv,winsorize,12.0,80.41644026585584
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_blue_participant_8_trial_2.csv,zscore,10.0,75.76002316217304
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_orange_participant_24_trial_2.csv,delete,6.25,120.91209016696187
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_orange_participant_24_trial_2.csv,iforest,7.0,119.82646454780362
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_orange_participant_24_trial_2.csv,winsorize,15.0,127.0785537143176
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_orange_participant_24_trial_2.csv,zscore,11.0,114.763624198394
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_orange_participant_50_trial_3.csv,delete,8.75,81.20073611771089
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_orange_participant_50_trial_3.csv,iforest,5.0,77.48325570798133
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_orange_participant_50_trial_3.csv,winsorize,15.0,85.5403725292666
+d1,01_EyeT4Empathy\EyeT\EyeT\EyeT_group_dataset_II_image_name_grey_orange_participant_50_trial_3.csv,zscore,11.0,58.13407015513653
+d2,02_Autism_EyeTracking\Eye-tracking Output\1.csv,delete,10.0,260.9409478159553
+d2,02_Autism_EyeTracking\Eye-tracking Output\1.csv,iforest,2.5,256.4592803492526
+d2,02_Autism_EyeTracking\Eye-tracking Output\1.csv,winsorize,10.0,260.9409478159553
+d2,02_Autism_EyeTracking\Eye-tracking Output\1.csv,zscore,13.0,263.0997900415797
+d2,02_Autism_EyeTracking\Eye-tracking Output\10.csv,delete,8.5,236.02747287106723
+d2,02_Autism_EyeTracking\Eye-tracking Output\10.csv,iforest,3.0,228.55098725946945
+d2,02_Autism_EyeTracking\Eye-tracking Output\10.csv,winsorize,14.0,235.97771595561449
+d2,02_Autism_EyeTracking\Eye-tracking Output\10.csv,zscore,12.0,236.94710338964603
+d2,02_Autism_EyeTracking\Eye-tracking Output\11.csv,delete,14.5,327.52740960741534
+d2,02_Autism_EyeTracking\Eye-tracking Output\11.csv,iforest,7.0,325.03876535506373
+d2,02_Autism_EyeTracking\Eye-tracking Output\11.csv,winsorize,11.0,327.52740960741534
+d2,02_Autism_EyeTracking\Eye-tracking Output\11.csv,zscore,8.0,325.5056598167505
+d2,02_Autism_EyeTracking\Eye-tracking Output\12.csv,delete,3.0,139.64505471926026
+d2,02_Autism_EyeTracking\Eye-tracking Output\12.csv,iforest,11.5,148.60641670120253
+d2,02_Autism_EyeTracking\Eye-tracking Output\12.csv,winsorize,9.0,143.9639950520468
+d2,02_Autism_EyeTracking\Eye-tracking Output\12.csv,zscore,13.0,149.15904918682975
+d2,02_Autism_EyeTracking\Eye-tracking Output\14.csv,delete,4.75,192.4895223429125
+d2,02_Autism_EyeTracking\Eye-tracking Output\14.csv,iforest,5.5,217.1607264124456
+d2,02_Autism_EyeTracking\Eye-tracking Output\14.csv,winsorize,13.0,224.74749751230095
+d2,02_Autism_EyeTracking\Eye-tracking Output\14.csv,zscore,12.0,212.28886742241195
+d2,02_Autism_EyeTracking\Eye-tracking Output\15.csv,delete,7.25,161.8708987123999
+d2,02_Autism_EyeTracking\Eye-tracking Output\15.csv,iforest,7.0,162.8014873481043
+d2,02_Autism_EyeTracking\Eye-tracking Output\15.csv,winsorize,12.0,164.0680994546287
+d2,02_Autism_EyeTracking\Eye-tracking Output\15.csv,zscore,13.0,164.94277639786293
+d2,02_Autism_EyeTracking\Eye-tracking Output\16.csv,delete,12.0,278.5592509389891
+d2,02_Autism_EyeTracking\Eye-tracking Output\16.csv,iforest,5.0,274.5741983294624
+d2,02_Autism_EyeTracking\Eye-tracking Output\16.csv,winsorize,9.0,278.5592509389892
+d2,02_Autism_EyeTracking\Eye-tracking Output\16.csv,zscore,12.0,284.1215826303974
+d2,02_Autism_EyeTracking\Eye-tracking Output\17.csv,delete,13.0,574.5754626047496
+d2,02_Autism_EyeTracking\Eye-tracking Output\17.csv,iforest,8.0,541.1954487113532
+d2,02_Autism_EyeTracking\Eye-tracking Output\17.csv,winsorize,15.0,548.263365060498
+d2,02_Autism_EyeTracking\Eye-tracking Output\17.csv,zscore,3.0,498.6131337850924
+d2,02_Autism_EyeTracking\Eye-tracking Output\19.csv,delete,2.5,181.29103781796243
+d2,02_Autism_EyeTracking\Eye-tracking Output\19.csv,iforest,8.0,196.99678256367855
+d2,02_Autism_EyeTracking\Eye-tracking Output\19.csv,winsorize,14.0,195.25661834516816
+d2,02_Autism_EyeTracking\Eye-tracking Output\19.csv,zscore,15.0,201.4964758833052
+d2,02_Autism_EyeTracking\Eye-tracking Output\2.csv,delete,10.5,238.7729880509699
+d2,02_Autism_EyeTracking\Eye-tracking Output\2.csv,iforest,4.5,237.7901828751789
+d2,02_Autism_EyeTracking\Eye-tracking Output\2.csv,winsorize,13.0,240.87460898157016
+d2,02_Autism_EyeTracking\Eye-tracking Output\2.csv,zscore,8.0,240.3046320895132
+d2,02_Autism_EyeTracking\Eye-tracking Output\20.csv,delete,12.5,489.3176573141952
+d2,02_Autism_EyeTracking\Eye-tracking Output\20.csv,iforest,8.0,462.2034595001328
+d2,02_Autism_EyeTracking\Eye-tracking Output\20.csv,winsorize,15.0,470.0270008059216
+d2,02_Autism_EyeTracking\Eye-tracking Output\20.csv,zscore,3.0,456.6243121637191
+d2,02_Autism_EyeTracking\Eye-tracking Output\21.csv,delete,11.5,277.88003535795696
+d2,02_Autism_EyeTracking\Eye-tracking Output\21.csv,iforest,8.0,274.4850778302281
+d2,02_Autism_EyeTracking\Eye-tracking Output\21.csv,winsorize,13.0,277.88003535795696
+d2,02_Autism_EyeTracking\Eye-tracking Output\21.csv,zscore,5.0,273.80899116640137
+d2,02_Autism_EyeTracking\Eye-tracking Output\23.csv,delete,12.5,380.3540324848408
+d2,02_Autism_EyeTracking\Eye-tracking Output\23.csv,iforest,8.0,364.3757296352499
+d2,02_Autism_EyeTracking\Eye-tracking Output\23.csv,winsorize,15.0,367.1711175700049
+d2,02_Autism_EyeTracking\Eye-tracking Output\23.csv,zscore,2.5,327.99803120569413
+d2,02_Autism_EyeTracking\Eye-tracking Output\24.csv,delete,12.5,211.90041765514184
+d2,02_Autism_EyeTracking\Eye-tracking Output\24.csv,iforest,9.0,210.87100537318324
+d2,02_Autism_EyeTracking\Eye-tracking Output\24.csv,winsorize,12.0,211.56435855601984
+d2,02_Autism_EyeTracking\Eye-tracking Output\24.csv,zscore,3.0,207.05079715961443
+d2,02_Autism_EyeTracking\Eye-tracking Output\25.csv,delete,14.5,213.3306247663668
+d2,02_Autism_EyeTracking\Eye-tracking Output\25.csv,iforest,6.0,206.2641773503004
+d2,02_Autism_EyeTracking\Eye-tracking Output\25.csv,winsorize,9.0,207.1902340917557
+d2,02_Autism_EyeTracking\Eye-tracking Output\25.csv,zscore,12.0,210.1792799791758
+d2,02_Autism_EyeTracking\Eye-tracking Output\3.csv,delete,11.5,263.1334894548243
+d2,02_Autism_EyeTracking\Eye-tracking Output\3.csv,iforest,3.5,257.36338777280827
+d2,02_Autism_EyeTracking\Eye-tracking Output\3.csv,winsorize,13.0,262.89609645763176
+d2,02_Autism_EyeTracking\Eye-tracking Output\3.csv,zscore,9.0,254.2395284830326
+d2,02_Autism_EyeTracking\Eye-tracking Output\5.csv,delete,8.0,192.92994322011515
+d2,02_Autism_EyeTracking\Eye-tracking Output\5.csv,iforest,5.0,196.4882670784569
+d2,02_Autism_EyeTracking\Eye-tracking Output\5.csv,winsorize,14.0,201.1305041854707
+d2,02_Autism_EyeTracking\Eye-tracking Output\5.csv,zscore,12.0,178.68801815720784
+d2,02_Autism_EyeTracking\Eye-tracking Output\6.csv,delete,2.5,168.04769229783136
+d2,02_Autism_EyeTracking\Eye-tracking Output\6.csv,iforest,16.5,175.6208305647182
+d2,02_Autism_EyeTracking\Eye-tracking Output\6.csv,winsorize,7.0,172.42023710351364
+d2,02_Autism_EyeTracking\Eye-tracking Output\6.csv,zscore,11.0,174.24929501401576
+d2,02_Autism_EyeTracking\Eye-tracking Output\7.csv,delete,15.5,358.449650748177
+d2,02_Autism_EyeTracking\Eye-tracking Output\7.csv,iforest,8.5,354.48741311010235
+d2,02_Autism_EyeTracking\Eye-tracking Output\7.csv,winsorize,12.0,352.886544611868
+d2,02_Autism_EyeTracking\Eye-tracking Output\7.csv,zscore,5.0,347.7653833047407
+d2,02_Autism_EyeTracking\Eye-tracking Output\9.csv,delete,3.0,119.41051693715303
+d2,02_Autism_EyeTracking\Eye-tracking Output\9.csv,iforest,7.0,132.29095851435798
+d2,02_Autism_EyeTracking\Eye-tracking Output\9.csv,winsorize,14.0,131.4153819844746
+d2,02_Autism_EyeTracking\Eye-tracking Output\9.csv,zscore,13.0,139.1214147027996
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1003_T1_Syllables_raw.csv,delete,7.0,59.81446304116923
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1003_T1_Syllables_raw.csv,iforest,9.0,70.8498370609912
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1003_T1_Syllables_raw.csv,winsorize,14.0,72.15027142467308
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1003_T1_Syllables_raw.csv,zscore,10.0,70.27048059621453
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1019_T5_Pseudo_Text_raw.csv,delete,4.0,50.73780240309116
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1019_T5_Pseudo_Text_raw.csv,iforest,13.0,71.80615608890453
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1019_T5_Pseudo_Text_raw.csv,winsorize,6.0,50.736692999225255
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1019_T5_Pseudo_Text_raw.csv,zscore,12.0,66.22738923364692
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1040_T4_Meaningful_Text_raw.csv,delete,6.5,61.68825258934001
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1040_T4_Meaningful_Text_raw.csv,iforest,8.0,65.81658324667562
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1040_T4_Meaningful_Text_raw.csv,winsorize,13.0,67.36445427724398
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1040_T4_Meaningful_Text_raw.csv,zscore,11.0,60.62176259644127
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1075_T1_Syllables_raw.csv,delete,9.0,65.63698896563231
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1075_T1_Syllables_raw.csv,iforest,9.0,66.52265019216406
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1075_T1_Syllables_raw.csv,winsorize,14.0,70.69988176939057
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1075_T1_Syllables_raw.csv,zscore,6.0,49.03779457007166
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1095_T5_Pseudo_Text_raw.csv,delete,6.0,52.33314356428141
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1095_T5_Pseudo_Text_raw.csv,iforest,7.0,54.22222837923971
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1095_T5_Pseudo_Text_raw.csv,winsorize,13.0,54.75055142593659
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1095_T5_Pseudo_Text_raw.csv,zscore,11.0,60.95274825115515
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1134_T4_Meaningful_Text_raw.csv,delete,4.5,52.34829591407959
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1134_T4_Meaningful_Text_raw.csv,iforest,6.0,56.700924780906696
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1134_T4_Meaningful_Text_raw.csv,winsorize,14.0,58.760582641518255
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1134_T4_Meaningful_Text_raw.csv,zscore,11.0,56.95787264772379
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1169_T1_Syllables_raw.csv,delete,9.5,59.80691153955388
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1169_T1_Syllables_raw.csv,iforest,11.0,65.60389202256476
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1169_T1_Syllables_raw.csv,winsorize,14.0,67.04083768518859
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1169_T1_Syllables_raw.csv,zscore,4.0,50.2422855230241
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1187_T5_Pseudo_Text_raw.csv,delete,6.5,50.99165041762789
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1187_T5_Pseudo_Text_raw.csv,iforest,8.0,53.51041756112232
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1187_T5_Pseudo_Text_raw.csv,winsorize,13.0,53.68750769473306
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1187_T5_Pseudo_Text_raw.csv,zscore,11.0,49.23287310443782
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1254_T4_Meaningful_Text_raw.csv,delete,8.5,66.10263452606847
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1254_T4_Meaningful_Text_raw.csv,iforest,9.0,73.12767288428022
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1254_T4_Meaningful_Text_raw.csv,winsorize,15.0,75.74485934618345
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1254_T4_Meaningful_Text_raw.csv,zscore,3.0,50.15739466212119
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1263_T1_Syllables_raw.csv,delete,6.5,66.00839126218018
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1263_T1_Syllables_raw.csv,iforest,8.0,68.7748894659545
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1263_T1_Syllables_raw.csv,winsorize,14.0,69.23990674506398
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1263_T1_Syllables_raw.csv,zscore,11.0,61.17355702359121
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1284_T5_Pseudo_Text_raw.csv,delete,9.0,52.95864136125682
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1284_T5_Pseudo_Text_raw.csv,iforest,11.0,54.99315035636955
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1284_T5_Pseudo_Text_raw.csv,winsorize,14.0,58.3110536236894
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1284_T5_Pseudo_Text_raw.csv,zscore,4.0,45.63245079086174
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1318_T4_Meaningful_Text_raw.csv,delete,4.0,56.24907042611283
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1318_T4_Meaningful_Text_raw.csv,iforest,10.0,65.55123765819496
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1318_T4_Meaningful_Text_raw.csv,winsorize,15.0,64.49105626402651
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1318_T4_Meaningful_Text_raw.csv,zscore,11.0,49.3499291609037
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1350_T1_Syllables_raw.csv,delete,7.5,57.85610933402577
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1350_T1_Syllables_raw.csv,iforest,8.0,61.44063304244691
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1350_T1_Syllables_raw.csv,winsorize,14.0,63.284577453864685
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1350_T1_Syllables_raw.csv,zscore,11.0,56.63828542468924
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1398_T5_Pseudo_Text_raw.csv,delete,7.0,73.82154229421309
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1398_T5_Pseudo_Text_raw.csv,iforest,7.0,71.19741898823547
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1398_T5_Pseudo_Text_raw.csv,winsorize,14.0,74.45633128238693
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1398_T5_Pseudo_Text_raw.csv,zscore,11.0,70.08061935214332
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1459_T4_Meaningful_Text_raw.csv,delete,4.0,51.31979232894892
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1459_T4_Meaningful_Text_raw.csv,iforest,8.0,58.25422790874696
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1459_T4_Meaningful_Text_raw.csv,winsorize,13.0,57.072173213427575
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1459_T4_Meaningful_Text_raw.csv,zscore,11.0,73.08242268659959
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1591_T1_Syllables_raw.csv,delete,6.5,60.44618827274394
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1591_T1_Syllables_raw.csv,iforest,8.0,70.47042562880364
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1591_T1_Syllables_raw.csv,winsorize,13.0,70.95566603426792
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1591_T1_Syllables_raw.csv,zscore,11.0,65.00946478772408
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1729_T5_Pseudo_Text_raw.csv,delete,10.0,39.53991324582312
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1729_T5_Pseudo_Text_raw.csv,iforest,8.0,37.3497696479927
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1729_T5_Pseudo_Text_raw.csv,winsorize,12.0,39.32208005494275
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1729_T5_Pseudo_Text_raw.csv,zscore,9.0,36.09679796450562
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1859_T4_Meaningful_Text_raw.csv,delete,5.5,19.768685731067567
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1859_T4_Meaningful_Text_raw.csv,iforest,9.0,19.069622282921998
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1859_T4_Meaningful_Text_raw.csv,winsorize,11.0,20.64127570585179
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1859_T4_Meaningful_Text_raw.csv,zscore,16.0,20.80961386043508
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1913_T1_Syllables_raw.csv,delete,5.0,85.26816011996958
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1913_T1_Syllables_raw.csv,iforest,6.0,93.12420486822384
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1913_T1_Syllables_raw.csv,winsorize,14.0,95.45478417342696
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1913_T1_Syllables_raw.csv,zscore,11.0,88.32304160836289
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1996_T5_Pseudo_Text_raw.csv,delete,11.0,50.4052534394116
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1996_T5_Pseudo_Text_raw.csv,iforest,8.0,47.52992681143167
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1996_T5_Pseudo_Text_raw.csv,winsorize,13.0,50.399737642722286
+d5,05_ETDD70_Dyslexia\13332134\data\data\Subject_1996_T5_Pseudo_Text_raw.csv,zscore,5.0,43.10912766594448
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_0043er_combined_raw.csv,delete,5.75,102.36358780444982
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_0043er_combined_raw.csv,iforest,6.0,112.27335386505736
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_0043er_combined_raw.csv,winsorize,15.0,116.87684151506453
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_0043er_combined_raw.csv,zscore,11.0,100.112592018472
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_0972rs_combined_raw.csv,delete,3.5,63.7520212937492
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_0972rs_combined_raw.csv,iforest,11.0,92.20609534900184
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_0972rs_combined_raw.csv,winsorize,13.0,90.1532656871528
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_0972rs_combined_raw.csv,zscore,9.0,83.52049412927843
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_1776yy_combined_raw.csv,delete,3.0,99.44653295020268
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_1776yy_combined_raw.csv,iforest,9.0,121.11837948739856
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_1776yy_combined_raw.csv,winsorize,13.0,119.00750848077143
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_1776yy_combined_raw.csv,zscore,11.0,125.6407341239536
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_1947ne_combined_raw.csv,delete,9.5,82.52126340548016
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_1947ne_combined_raw.csv,iforest,13.0,76.61431214407732
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_1947ne_combined_raw.csv,winsorize,8.0,81.34446823375711
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_1947ne_combined_raw.csv,zscore,3.0,51.19577219161546
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2009dl_combined_raw.csv,delete,4.0,73.23294311203061
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2009dl_combined_raw.csv,iforest,14.0,84.79629375606511
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2009dl_combined_raw.csv,winsorize,11.0,82.33417880677642
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2009dl_combined_raw.csv,zscore,13.0,75.41325837277218
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2025es_combined_raw.csv,delete,5.0,20.633648438691758
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2025es_combined_raw.csv,iforest,14.0,33.592681999296914
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2025es_combined_raw.csv,winsorize,10.0,31.2705071439795
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2025es_combined_raw.csv,zscore,11.0,31.32502104023005
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2033kt_combined_raw.csv,delete,4.0,83.82514969890491
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2033kt_combined_raw.csv,iforest,8.0,97.0143771636056
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2033kt_combined_raw.csv,winsorize,13.0,96.78643728077468
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2033kt_combined_raw.csv,zscore,11.0,87.296740362029
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2065ey_combined_raw.csv,delete,5.5,134.54942553568816
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2065ey_combined_raw.csv,iforest,13.0,161.35721479161458
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2065ey_combined_raw.csv,winsorize,10.0,151.7414401174863
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2065ey_combined_raw.csv,zscore,4.0,126.99315183909933
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2086ty_combined_raw.csv,delete,6.0,40.06028329840325
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2086ty_combined_raw.csv,iforest,16.0,44.92023013924662
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2086ty_combined_raw.csv,winsorize,11.0,41.95854907279008
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2086ty_combined_raw.csv,zscore,5.0,38.796726944934846
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2112el_combined_raw.csv,delete,5.0,110.2693218517584
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2112el_combined_raw.csv,iforest,6.0,119.51405647703294
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2112el_combined_raw.csv,winsorize,12.0,120.74535980058764
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2112el_combined_raw.csv,zscore,11.0,116.2726083589298
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2139ha_combined_raw.csv,delete,7.0,170.71628602584798
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2139ha_combined_raw.csv,iforest,8.0,182.4825550776901
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2139ha_combined_raw.csv,winsorize,14.0,190.22855119244272
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2139ha_combined_raw.csv,zscore,5.0,164.28093738666976
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2152so_combined_raw.csv,delete,9.5,146.56667029866256
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2152so_combined_raw.csv,iforest,15.0,158.75039509021252
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2152so_combined_raw.csv,winsorize,8.0,150.52590122827186
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2152so_combined_raw.csv,zscore,3.0,135.83475759426312
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2158yn_combined_raw.csv,delete,2.5,42.42162824036796
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2158yn_combined_raw.csv,iforest,9.0,50.64025598617451
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2158yn_combined_raw.csv,winsorize,13.0,49.34082919859002
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2158yn_combined_raw.csv,zscore,11.0,49.80409024234254
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2172lt_combined_raw.csv,delete,3.5,58.51457469385447
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2172lt_combined_raw.csv,iforest,10.0,85.92334899693526
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2172lt_combined_raw.csv,winsorize,13.0,82.97596123366469
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2172lt_combined_raw.csv,zscore,11.0,79.14866941230983
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2221ee_combined_raw.csv,delete,3.0,44.42263676297684
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2221ee_combined_raw.csv,iforest,13.0,53.41181090485679
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2221ee_combined_raw.csv,winsorize,9.0,46.91660116906552
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2221ee_combined_raw.csv,zscore,16.0,50.12595724561197
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2278te_combined_raw.csv,delete,5.5,124.4947304695806
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2278te_combined_raw.csv,iforest,5.5,130.49228473349913
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2278te_combined_raw.csv,winsorize,15.0,134.98794045273945
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2278te_combined_raw.csv,zscore,11.0,123.64975675855912
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2702SZ_combined_raw.csv,delete,9.5,58.41885610815535
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2702SZ_combined_raw.csv,iforest,16.0,68.32377358210246
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2702SZ_combined_raw.csv,winsorize,7.0,61.39179661943602
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2702SZ_combined_raw.csv,zscore,5.0,57.78264968159569
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2720dn_combined_raw.csv,delete,9.0,156.30552588192816
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2720dn_combined_raw.csv,iforest,10.0,188.51757567693215
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2720dn_combined_raw.csv,winsorize,14.0,176.3116512815281
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2720dn_combined_raw.csv,zscore,3.0,105.66333139338909
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2775ar_combined_raw.csv,delete,4.0,83.65138642299276
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2775ar_combined_raw.csv,iforest,8.0,94.275946544195
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2775ar_combined_raw.csv,winsorize,15.0,94.01337092958065
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2775ar_combined_raw.csv,zscore,11.0,85.66862441010926
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2802ln_combined_raw.csv,delete,7.0,146.1572606392875
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2802ln_combined_raw.csv,iforest,11.0,158.82234655677146
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2802ln_combined_raw.csv,winsorize,14.0,157.7104399800755
+d6,06_Hollywood_Gaze\GazeData\NV\csv\Subject_2802ln_combined_raw.csv,zscore,3.0,138.07467047969726
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P01_BROWSE.csv,delete,3.75,211.90718868961207
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P01_BROWSE.csv,iforest,6.5,193.0823413482977
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P01_BROWSE.csv,winsorize,14.0,264.3759238600281
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P01_BROWSE.csv,zscore,10.0,272.35582310247884
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P02_INTERPRET.csv,delete,5.0,156.37782089562867
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P02_INTERPRET.csv,iforest,5.0,146.6746721811897
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P02_INTERPRET.csv,winsorize,9.0,158.26575284483232
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P02_INTERPRET.csv,zscore,15.0,168.9351668191059
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P03_READ.csv,delete,11.25,195.759303444018
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P03_READ.csv,iforest,7.5,183.7373271967496
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P03_READ.csv,winsorize,15.0,188.67394945357267
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P03_READ.csv,zscore,6.0,174.1946040011259
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P04_WATCH.csv,delete,4.25,169.03873326215475
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P04_WATCH.csv,iforest,8.0,171.3448380071769
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P04_WATCH.csv,winsorize,14.0,305.78676292836263
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P04_WATCH.csv,zscore,10.0,249.360196916262
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P06_BROWSE.csv,delete,9.0,202.8704103342852
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P06_BROWSE.csv,iforest,7.0,200.4137189677866
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P06_BROWSE.csv,winsorize,12.0,202.8704103342852
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P06_BROWSE.csv,zscore,11.0,205.66678563058605
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P07_INTERPRET.csv,delete,4.0,164.36183584890125
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P07_INTERPRET.csv,iforest,10.0,159.43767195195178
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P07_INTERPRET.csv,winsorize,11.0,235.1905033890926
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P07_INTERPRET.csv,zscore,17.0,218.63059468576307
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P08_READ.csv,delete,9.5,211.0476843358397
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P08_READ.csv,iforest,9.0,205.2669503116904
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P08_READ.csv,winsorize,14.0,211.04768433583976
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P08_READ.csv,zscore,7.0,197.7235249126373
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P09_WATCH.csv,delete,4.5,217.916658408332
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P09_WATCH.csv,iforest,5.5,235.0949000725745
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P09_WATCH.csv,winsorize,15.0,286.59544835572524
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P09_WATCH.csv,zscore,12.0,272.74230129925434
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P11_BROWSE.csv,delete,9.0,215.85247126946888
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P11_BROWSE.csv,iforest,6.5,210.7680132406372
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P11_BROWSE.csv,winsorize,14.0,216.0892919795471
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P11_BROWSE.csv,zscore,12.0,210.2342870872899
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P12_INTERPRET.csv,delete,6.5,161.24949744568897
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P12_INTERPRET.csv,iforest,8.5,153.97498321008337
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P12_INTERPRET.csv,winsorize,13.0,265.0384433529488
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P12_INTERPRET.csv,zscore,15.0,266.8530639815054
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P13_READ.csv,delete,7.25,143.7115368668851
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P13_READ.csv,iforest,6.5,106.21104102163451
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P13_READ.csv,winsorize,14.0,196.7419796644823
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P13_READ.csv,zscore,8.0,136.68421347267025
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P14_WATCH.csv,delete,5.25,244.79524129437587
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P14_WATCH.csv,iforest,6.0,251.6518759450576
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P14_WATCH.csv,winsorize,14.0,359.1063636727636
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P14_WATCH.csv,zscore,10.0,348.9930228304518
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P16_BROWSE.csv,delete,6.75,254.49055345102624
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P16_BROWSE.csv,iforest,6.5,249.55883787059523
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P16_BROWSE.csv,winsorize,14.0,275.14197897840563
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P16_BROWSE.csv,zscore,12.0,261.66770738649444
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P17_INTERPRET.csv,delete,3.5,283.65899983368706
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P17_INTERPRET.csv,iforest,9.0,274.40562433497365
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P17_INTERPRET.csv,winsorize,7.0,286.1402627820206
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P17_INTERPRET.csv,zscore,15.0,292.9987941884982
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P18_READ.csv,delete,6.25,143.99967901648884
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P18_READ.csv,iforest,6.5,102.74947467240185
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P18_READ.csv,winsorize,14.0,205.6629362281193
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P18_READ.csv,zscore,10.0,127.44443057800376
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P19_WATCH.csv,delete,5.75,188.8307167749317
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P19_WATCH.csv,iforest,7.0,195.10705405444983
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P19_WATCH.csv,winsorize,14.0,315.16676383364444
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P19_WATCH.csv,zscore,12.0,315.5899939712712
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P21_BROWSE.csv,delete,5.25,235.2799145440532
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P21_BROWSE.csv,iforest,5.5,237.86744800159596
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P21_BROWSE.csv,winsorize,13.0,321.6190623488851
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P21_BROWSE.csv,zscore,12.0,316.8856038190028
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P22_INTERPRET.csv,delete,3.5,145.10898458116338
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P22_INTERPRET.csv,iforest,9.0,141.29499342788208
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P22_INTERPRET.csv,winsorize,7.0,155.41549958730968
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P22_INTERPRET.csv,zscore,15.0,174.92532985485747
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P23_READ.csv,delete,11.0,198.5126594368225
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P23_READ.csv,iforest,8.0,194.88518134759775
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P23_READ.csv,winsorize,14.0,198.5126594368225
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P23_READ.csv,zscore,5.0,185.7580985757726
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P24_WRITE.csv,delete,9.5,307.1713809596572
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P24_WRITE.csv,iforest,8.0,306.14116234181137
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P24_WRITE.csv,winsorize,13.0,307.1713809596572
+d7,07_Desktop_Activities\archive\dataset_normalised_5mins\P24_WRITE.csv,zscore,10.0,310.9122541675455

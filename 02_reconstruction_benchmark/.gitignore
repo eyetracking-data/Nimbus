@@ -1,0 +1,23 @@
+# Raw third-party gaze data: obtain separately; never commit them.
+/data/raw/*
+!/data/raw/README.md
+
+# Full experiment re-runs (many CSVs; avoid silently overwriting archival results).
+/outputs_journal_3mask_20dateien/
+/outputs_journal/
+
+# Local caches, editors, checkpoint notebooks, generated workbook outputs.
+.ipynb_checkpoints/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.pyc
+*.tmp
+*.bak

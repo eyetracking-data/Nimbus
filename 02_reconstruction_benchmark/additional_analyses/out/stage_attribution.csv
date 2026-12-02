@@ -1,0 +1,6 @@
+state,severity,eta2_mv,eta2_outlier,eta2_norm,eta2_filter,eta2_cap,median_rank_mv_knn,median_rank_mv_locf,median_rank_mv_mean
+original,0.0,0.41,0.173,0.044,0.021,0.008,11.0,4.0,14.0
+missing,0.2,0.473,0.208,0.049,0.015,0.002,11.0,4.0,14.0
+noise,0.2,0.266,0.238,0.04,0.131,0.03,10.0,4.0,14.0
+outliers,0.2,0.026,0.058,0.019,0.136,0.283,10.0,12.0,8.0
+combined,0.2,0.005,0.077,0.028,0.113,0.135,9.0,13.0,10.0

@@ -1,0 +1,6 @@
+dataset_code,files,rows,label_clusters,RMSE_verfuegbar,coverage_median,dataset,cluster_hinweis
+d1,20,19500,18,76.0,1.0,EyeT4Empathy,18 Dateiname-Probanden
+d2,20,19500,0,76.0,1.0,Autism,Teilnehmerkennungen unbekannt
+d5,20,19500,20,76.0,1.0,ETDD70,20 Probandenlabels
+d6,20,19500,1,76.0,1.0,Hollywood Gaze,nur ein erkanntes Cluster
+d7,20,19500,20,76.0,1.0,Desktop Activities,20 Probandenlabels

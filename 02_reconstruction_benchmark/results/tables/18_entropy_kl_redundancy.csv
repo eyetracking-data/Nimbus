@@ -1,0 +1,2 @@
+check,observed,interpretation
+max_abs_delta_shannon_plus_delta_kl,7.549516567451064e-15,≈0 bedeutet mathematische Redundanz unter derselben Uniform-Referenz
