@@ -1,12 +1,12 @@
-variant,rho RMSE,rho Accuracy,rho Precision,rho Saccade F1,Regret RMSE %,Regret accuracy %,Better than median
-M0 version 1 (ADBIS),-0.137,-0.333,-0.263,-0.291,88.502,23.117,0.388
-M1 + SC penalised,-0.248,-0.368,-0.298,-0.295,182.505,25.842,0.234
-M2 + no IF deduction,-0.448,-0.469,-0.454,-0.503,185.346,25.413,0.225
-M3 + native coordinates,-0.233,-0.296,0.019,0.006,60.175,21.832,0.697
-M4 + fixed bins,-0.276,-0.418,-0.108,-0.105,65.899,23.995,0.739
-"M5 + relative, within recording",0.227,-0.011,0.559,0.66,40.02,16.049,0.948
-M6 + entropy reversed,0.383,0.212,0.748,0.838,37.519,13.392,0.895
-M7 + condition-aware orientation,0.639,0.33,0.865,0.824,2.458,11.524,0.976
-Reference: path length only,0.551,0.262,0.836,0.892,2.048,11.347,0.972
-Random choice,,,,,136.897,20.214,0.479
-Interpolation only (P00),,,,,8.177,4.373,0.899
+variant,rho RMSE,rho Accuracy,rho Precision,rho Saccade F1,rho Coverage,Regret RMSE %,Regret accuracy %,Better than median
+M0 version 1 (ADBIS),-0.137,-0.333,-0.263,-0.291,0.468,88.502,23.117,0.388
+M1 + SC penalised,-0.248,-0.368,-0.298,-0.295,0.615,182.505,25.842,0.234
+M2 + no IF deduction,-0.448,-0.469,-0.454,-0.503,0.323,185.346,25.413,0.225
+M3 + native coordinates,-0.233,-0.296,0.019,0.006,0.481,60.175,21.832,0.697
+M4 + fixed bins,-0.276,-0.418,-0.108,-0.105,0.571,65.899,23.995,0.739
+"M5 + relative, within recording",0.227,-0.011,0.559,0.66,0.406,40.02,16.049,0.948
+M6 + entropy reversed,0.383,0.212,0.748,0.838,0.089,37.519,13.392,0.895
+M7 + condition-aware orientation,0.639,0.33,0.865,0.824,-0.385,2.458,11.524,0.976
+Reference: path length only,0.551,0.262,0.836,0.892,-0.225,2.048,11.347,0.972
+Random choice,,,,,,136.897,20.214,0.479
+Interpolation only (P00),,,,,,8.177,4.373,0.899

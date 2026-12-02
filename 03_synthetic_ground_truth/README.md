@@ -1,6 +1,6 @@
 # 03 — Synthetic ground-truth evaluation (v3)
 
-This folder evaluates the 25 pipelines and the composite-index variants M0–M7 against a **known truth** (article Sections 4.4 and 8, Supplementary Material). The truth dimensions are RMSE, accuracy, precision, and saccade F1.
+This folder evaluates the 25 pipelines and examines which pipelines the composite-index variants M0–M7 recommend, against a **known truth** (article Sections 4.4 and 8, Supplementary Material). The truth dimensions are coverage (completeness), RMSE, accuracy, precision, and saccade F1.
 
 ## Why synthetic data
 Accuracy is the distance to the *true* gaze position. Recorded data contain only measured coordinates, which carry calibration error, drift, and noise themselves, and they have no true event labels. The reconstruction benchmark on recorded data (`02_reconstruction_benchmark/`) therefore measures only how well *recorded* positions are recovered. The simulation provides the reference that recorded data cannot: the true trajectory, true events, and controlled disturbances. No real recordings are used here.
@@ -32,6 +32,7 @@ Accuracy is the distance to the *true* gaze position. Recorded data contain only
 * There are 16 scenes per profile (scenes 0–7 for development, 8–15 for testing). This gives 1,760 recordings × conditions and 47,520 rows: the 25 pipelines, P00 (interpolation only), and RAW.
 
 ## Truth dimensions
+* **Coverage**: share of the time grid for which the pipeline returns a sample (completeness).
 * **RMSE** (px) over the full time grid. Samples that a pipeline removes are linearly interpolated for this evaluation only; the rule is fixed and the same for all pipelines. The output also contains `g_rmse_obs` (output samples only) and `g_coverage`.
 * **Accuracy**: median offset between estimated and true fixation centroids (px).
 * **Precision**: RMS sample-to-sample distance within true fixations (px).
@@ -52,23 +53,25 @@ Evaluation on the test scenes uses four quantities:
 * Spearman ρ between score and truth dimension across the 25 pipelines within each recording × condition
 * regret of the pipeline the score ranks first
 * share of recordings in which that pipeline is better than the median pipeline
-* cluster bootstrap over the 40 profile × scene clusters of the test split (500 resamples)
+* cluster bootstrap over the 40 profile × scene clusters of the test split (500 resamples; coverage uses a separate random stream so that the RMSE and accuracy intervals are unchanged)
 
 ## Main results (`results/table_B_variants.csv`, test scenes, median ρ; higher = better)
 
-| Variant | ρ RMSE [95 % CI] | ρ Accuracy | ρ Precision | ρ Saccade F1 | Regret RMSE | Regret Acc. | > Median |
-|---|---|---|---|---|---|---|---|
-| M0 conference version | −0.14 [−0.17, −0.10] | −0.33 | −0.26 | −0.29 | 89 % | 23 % | 39 % |
-| M1 + SC penalised | −0.25 | −0.37 | −0.30 | −0.30 | 183 % | 26 % | 23 % |
-| M2 + no IF deduction | −0.45 | −0.47 | −0.45 | −0.50 | 185 % | 25 % | 22 % |
-| M3 + native coordinates | −0.23 | −0.30 | 0.02 | 0.01 | 60 % | 22 % | 70 % |
-| M4 + fixed bins | −0.28 | −0.42 | −0.11 | −0.10 | 66 % | 24 % | 74 % |
-| M5 + relative, within recording | 0.23 | −0.01 | 0.56 | 0.66 | 40 % | 16 % | 95 % |
-| M6 + entropy reversed | 0.38 | 0.21 | 0.75 | 0.84 | 38 % | 13 % | 90 % |
-| M7 + learned orientation | **0.64** [0.61, 0.67] | **0.33** | **0.86** | 0.82 | 2.5 % | 11.5 % | **98 %** |
-| Path length only | 0.55 | 0.26 | 0.84 | **0.89** | 2.0 % | 11.4 % | 97 % |
-| Random choice | – | – | – | – | 137 % | 20 % | 48 % |
-| Interpolation only (P00) | – | – | – | – | 8 % | 4 % | 90 % |
+Each version of the index serves a different quality goal. The version of the conference paper (M0) agrees with **completeness** (coverage) and recommends pipelines that keep the recording complete, mainly by imputation. The modified versions recommend pipelines with low **positional error**, high precision and good event detection, at the cost of completeness.
+
+| Variant | ρ Coverage | ρ RMSE [95 % CI] | ρ Accuracy | ρ Precision | ρ Saccade F1 | Regret RMSE | Regret Acc. | > Median |
+|---|---|---|---|---|---|---|---|---|
+| M0 conference version | 0.47 | −0.14 [−0.17, −0.10] | −0.33 | −0.26 | −0.29 | 89 % | 23 % | 39 % |
+| M1 + SC penalised | **0.62** | −0.25 | −0.37 | −0.30 | −0.30 | 183 % | 26 % | 23 % |
+| M2 + no IF deduction | 0.32 | −0.45 | −0.47 | −0.45 | −0.50 | 185 % | 25 % | 22 % |
+| M3 + native coordinates | 0.48 | −0.23 | −0.30 | 0.02 | 0.01 | 60 % | 22 % | 70 % |
+| M4 + fixed bins | 0.57 | −0.28 | −0.42 | −0.11 | −0.10 | 66 % | 24 % | 74 % |
+| M5 + relative, within recording | 0.41 | 0.23 | −0.01 | 0.56 | 0.66 | 40 % | 16 % | 95 % |
+| M6 + entropy reversed | 0.09 | 0.38 | 0.21 | 0.75 | 0.84 | 38 % | 13 % | 90 % |
+| M7 + learned orientation | −0.39 | **0.64** [0.61, 0.67] | **0.33** | **0.86** | 0.82 | 2.5 % | 11.5 % | **98 %** |
+| Path length only | −0.23 | 0.55 | 0.26 | 0.84 | **0.89** | 2.0 % | 11.4 % | 97 % |
+| Random choice | – | – | – | – | – | 137 % | 20 % | 48 % |
+| Interpolation only (P00) | – | – | – | – | – | 8 % | 4 % | 90 % |
 
 ## Files
 * `synth_v3.py`: model, disturbances, pipelines, truth dimensions, and the full run (`python synth_v3.py 0 16`, about 11 min on 2 cores).

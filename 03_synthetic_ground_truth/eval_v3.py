@@ -7,8 +7,8 @@ Outputs (results/):
   table_A_rank_rmse_by_kind.csv      median within-case RMSE rank, pipeline x kind (heatmap source)
   table_A_rank_acc_by_kind.csv       median within-case accuracy rank, pipeline x kind
   table_A_by_profile.csv             medians per device profile
-  table_B_variants.csv               variants: median rho with each truth dimension, regret, hit rates (test scenes)
-  table_B_variants_by_kind.csv       rho(score, -RMSE) and rho(score, -accuracy error) per kind
+  table_B_variants.csv               variants: median rho with each truth dimension (incl. coverage), regret, hit rates (test scenes)
+  table_B_variants_by_kind.csv       rho(score, -RMSE), rho(score, -accuracy error) and rho(score, coverage) per kind
   table_B_bootstrap.csv              scene-bootstrap 95% CIs for the main rho values
   table_C_metric_truth_rho.csv       each intrinsic metric change vs. truth dimensions, per kind
   m7_orientations.csv                orientations learned for M7 on development scenes
@@ -24,7 +24,8 @@ import synth_v3 as V
 
 HERE = Path(__file__).resolve().parent; OUT = HERE / 'results'; OUT.mkdir(exist_ok=True)
 TARGETS = {'RMSE': ('g_rmse', -1), 'Accuracy': ('g_acc_fix', -1),
-           'Precision': ('g_prec_fix', -1), 'Saccade F1': ('g_f1_sacc', 1)}
+           'Precision': ('g_prec_fix', -1), 'Saccade F1': ('g_f1_sacc', 1),
+           'Coverage': ('g_coverage', 1)}
 ORDER_K = V.KINDS
 
 
@@ -139,13 +140,14 @@ def evaluate(d, names):
     r = pd.DataFrame(res)
     r.to_csv(OUT / 'per_case_variant_scores.csv.gz', index=False)
     order = names + ['Random choice', 'Interpolation only (P00)']
-    agg = {c: (c, 'median') for c in ['rho RMSE', 'rho Accuracy', 'rho Precision', 'rho Saccade F1', 'Regret RMSE %', 'Regret accuracy %']}
+    agg = {c: (c, 'median') for c in ['rho RMSE', 'rho Accuracy', 'rho Precision', 'rho Saccade F1', 'rho Coverage', 'Regret RMSE %', 'Regret accuracy %']}
     agg['Better than median'] = ('Better than median', 'mean')
     B = r.groupby('variant').agg(**agg).reindex(order)
     B.round(3).to_csv(OUT / 'table_B_variants.csv')
     bk = r[r.variant.isin(names)].pivot_table(index='variant', columns='kind', values='rho RMSE', aggfunc='median').reindex(names)[ORDER_K]
     ba = r[r.variant.isin(names)].pivot_table(index='variant', columns='kind', values='rho Accuracy', aggfunc='median').reindex(names)[ORDER_K]
-    pd.concat({'rho RMSE': bk, 'rho Accuracy': ba}, axis=1).round(3).to_csv(OUT / 'table_B_variants_by_kind.csv')
+    bc = r[r.variant.isin(names)].pivot_table(index='variant', columns='kind', values='rho Coverage', aggfunc='median').reindex(names)[ORDER_K]
+    pd.concat({'rho RMSE': bk, 'rho Accuracy': ba, 'rho Coverage': bc}, axis=1).round(3).to_csv(OUT / 'table_B_variants_by_kind.csv')
     # scene-cluster bootstrap (scene x profile clusters)
     r['cluster'] = r.profile + '_' + r.scene.astype(str); cl = r.cluster.unique(); boot = []
     for s in names:
@@ -153,6 +155,11 @@ def evaluate(d, names):
         for tn in ['rho RMSE', 'rho Accuracy']:
             bs = [pd.concat([groups[c] for c in rng.choice(cl, len(cl))])[tn].median() for _ in range(500)]
             boot.append(dict(variant=s, target=tn, median=rs[tn].median(), lo=np.percentile(bs, 2.5), hi=np.percentile(bs, 97.5)))
+    rng_cov = np.random.default_rng(8)                     # separate stream: keeps the RMSE/accuracy intervals unchanged
+    for s in names:
+        rs = r[r.variant == s]; groups = {c: rs[rs.cluster == c] for c in cl}
+        bs = [pd.concat([groups[c] for c in rng_cov.choice(cl, len(cl))])['rho Coverage'].median() for _ in range(500)]
+        boot.append(dict(variant=s, target='rho Coverage', median=rs['rho Coverage'].median(), lo=np.percentile(bs, 2.5), hi=np.percentile(bs, 97.5)))
     pd.DataFrame(boot).round(3).to_csv(OUT / 'table_B_bootstrap.csv', index=False)
     return B, r
 
