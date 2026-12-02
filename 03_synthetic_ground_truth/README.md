@@ -73,12 +73,23 @@ Each version of the index serves a different quality goal. The version of the co
 | Random choice | – | – | – | – | – | 137 % | 20 % | 48 % |
 | Interpolation only (P00) | – | – | – | – | – | 8 % | 4 % | 90 % |
 
+## Runtime (`results/table_D_runtime.csv`, article Section 3.2)
+Measured on 220 synthetic recordings (5 profiles × 2 scenes × 22 conditions; 10 s each, 300–5,000 samples), one CPU core, median of 3 runs, preprocessing plus the eight intrinsic metrics:
+
+* Pipelines without Isolation Forest: median 1–2 ms per recording.
+* The seven pipelines with Isolation Forest (P03, P04, P07, P16, P20–P22): about 100 ms per recording.
+* All 25 pipelines together: about 0.7 s per recording; the full corpus of 1,760 recordings takes about 21 min on one core.
+* KNN imputation is fast for these short recordings but grows roughly quadratically with recording length (about 4 s at 30,000 samples in a separate test).
+
+The table also gives the 90 % quantile and the median per device profile. Absolute times depend on the hardware (here: x86_64, Python 3.13).
+
 ## Files
 * `synth_v3.py`: model, disturbances, pipelines, truth dimensions, and the full run (`python synth_v3.py 0 16`, about 11 min on 2 cores).
 * `eval_v3.py`: tables A/B/C, the variants, M7, and the bootstrap (`python eval_v3.py`, about 2 min).
 * `figures_v3.py`: figures in `figures/`. `v3_variants_by_kind.pdf` is article Figure 10, and `v3_pipeline_ranks_by_kind.pdf` is Supplementary Figure S1.
 * `synth_v3.ipynb`: executed notebook with all steps. By default it loads the stored simulation.
 * `build_notebook.py`: rebuilds the notebook.
+* `runtime_benchmark.py`: runtime of the 25 pipelines on the synthetic corpus (`python runtime_benchmark.py 2 3`, about 9 min on one core). Output: `results/table_D_runtime.csv` and `results/runtime_per_recording.csv.gz`.
 * `results/`: all tables. `results/cases.zip` holds the raw rows per profile × scene (80 pickles) and is unpacked to `results/cases/` on first use.
 * `nimbus_synth_study.py`, `nimbus_pipeline_core.py`, `pipelines_25_original.csv`, `historical_score_calibration.json`: pipeline implementation and the standardisation parameters of the audit.
 

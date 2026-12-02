@@ -14,7 +14,7 @@ NIMBUS (*Noise-Informed Metric-Based Upstream Screening*) evaluates 25 represent
 |---|---|---|
 | [`01_intrinsic_audit/`](01_intrinsic_audit) | Corpus-wide intrinsic audit: 406 files with 3,833 recordings from five public datasets; composite index; stage attribution (η²) | Sections 3 and 5 |
 | [`02_reconstruction_benchmark/`](02_reconstruction_benchmark) | Controlled reconstruction benchmark: 100 recordings × 3 masks × 13 signal conditions × 25 pipelines = 97,500 evaluations | Sections 4.3, 6 and 7 |
-| [`03_synthetic_ground_truth/`](03_synthetic_ground_truth) | Synthetic ground-truth evaluation: 1,760 simulated recordings with known true gaze; index variants M0–M7 | Sections 4.4 and 8, Supplementary Material |
+| [`03_synthetic_ground_truth/`](03_synthetic_ground_truth) | Synthetic ground-truth evaluation: 1,760 simulated recordings with known true gaze; index variants M0–M7; pipeline runtime | Sections 3.2, 4.4 and 8, Supplementary Material |
 | [`04_figures/`](04_figures) | Scripts that regenerate the data figures of the article from the folders above | all figures |
 
 ## Quick start
