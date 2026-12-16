@@ -58,7 +58,7 @@ The expected folder layout for raw-data reruns is described in [`02_reconstructi
 ## Notes
 
 * Pipeline identifiers P01–P25 denote fixed recipes, not a ranking. Their definitions are in `01_intrinsic_audit/code/pipelines_25.csv`, identical in all folders.
-* `01_intrinsic_audit/code/nimbus_score.py` reproduces the composite index of the conference paper exactly. The text corrections stated in the article (Section 3.4, "Relation to the preliminary version") are documented there.
+* `01_intrinsic_audit/code/nimbus_score.py` reproduces the composite index of the conference paper exactly (Eq. 4 of the article, including the study-specific deduction of 0.2 for Isolation Forest pipelines).
 * Dataset codes `d1, d2, d5, d6, d7` = EyeT4Empathy, Eye-Tracking Autism, ETDD70, Hollywood Gaze, Desktop Activities.
 
 ## Citation

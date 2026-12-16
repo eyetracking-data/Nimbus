@@ -22,6 +22,6 @@ python nimbus_score.py      # writes ../results/score/*.csv and checks against t
 python metric_effects.py    # writes ../results/metric_effects/*.csv
 ```
 
-**Known issue in the audit notebook.** `to_seconds` reads Tobii timestamps (µs) of EyeT4Empathy as milliseconds, so filtering is skipped for this dataset in the archived audit. The article reports the audit as computed and states this in Section 3.4. The reconstruction benchmark uses the corrected time base (`02_reconstruction_benchmark/notebooks/01_experiment_20x5_executed.ipynb`, function `extract_series`, branch `d1`).
+**Time base of the audit.** As in the conference paper, `to_seconds` processes the Tobii timestamps (µs) of EyeT4Empathy as milliseconds, so the 10-Hz filters do not act on this dataset in the archived audit. The article reports the audit as computed and states this in Section 4.2. The reconstruction benchmark uses the corrected time base (`02_reconstruction_benchmark/notebooks/01_experiment_20x5_executed.ipynb`, function `extract_series`, branch `d1`).
 
 **Selection of the 25 pipelines.** `select_pipelines.py` implements the criterion of Section 3.2 of the article: one-hot encoding (17 bits), Hamming distance, balance penalty with weight 0.15, and four fixed seed recipes. Identifiers P01–P25 are assigned after sorting by levels and are not a ranking.

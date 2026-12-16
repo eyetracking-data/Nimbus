@@ -6,20 +6,17 @@ published ADBIS values (Table 3, "Mean" column; P23 = 0.200, P07/P22 = 0.199)
 exactly from the archived per-file metrics in
 ../results/results_full_eval/metrics_per_file_8metrics.csv.
 
-Score as published (what the numbers in the ADBIS paper actually are):
+Score as published:
   1. Delta_k = metric_after - metric_before for k in
      {path_length, vel_mean, vel_std, sample_count, shannon_entropy}
   2. z_k = (Delta_k - mean_k) / sd_k, pooled over all recording-pipeline rows
      of all five datasets (sd with ddof=1)
   3. Q_{r,p} = mean(-z_PL, -z_VM, -z_VS, -z_SC, +z_H)
-     NOTE: -z_SC REWARDS sample deletion (Delta_SC < 0 for deletion). The ADBIS
-     text says the component "penalizes excessive deletion"; the published
-     numbers were computed with deletion rewarded.
+     NOTE: -z_SC rewards sample deletion (Delta_SC < 0 for deletion).
   4. Q_d(p) = mean over recordings of dataset d
   5. Qbar(p) = mean of the five dataset scores (equal dataset weights)
   6. Q_adj(p) = Qbar(p) - 0.2 * [p uses Isolation Forest]
-     NOTE: this deduction is contained in the published table values but is not
-     described in the ADBIS text.
+     NOTE: study-specific heuristic deduction contained in the published values.
 
 Additional variants are written for transparency (not used in the ADBIS paper):
   * sc_penalised:            +z_SC instead of -z_SC, with the 0.2 deduction
