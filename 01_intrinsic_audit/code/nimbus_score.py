@@ -24,7 +24,15 @@ Additional variants are written for transparency (not used in the ADBIS paper):
   * sc_penalised:            +z_SC instead of -z_SC, with the 0.2 deduction
   * sc_penalised_no_if:      +z_SC, without the deduction
 
-Usage:  python nimbus_score.py           (writes ../results/score/*.csv)
+Outputs (../results/score/):
+  score_as_published.csv               index as published (article Table 7, Figure 5)
+  score_variant_*.csv                  two comparison variants
+  component_spread.csv                 spread of each component across pipelines (Section 5.2)
+  delta_sd_by_dataset.csv              SD of the eight deltas per dataset (article Table 8)
+  if_deduction_components.csv          sample-count term of IF vs. other pipelines (Section 3.4)
+  sample_removal_by_outlier_method.csv share of observations with deleted samples (Section 3.4)
+
+Usage:  python nimbus_score.py
 """
 from pathlib import Path
 import numpy as np
@@ -92,6 +100,32 @@ def main() -> None:
     spread = z.groupby([pf['dataset'], pf['pipeline_id']]).mean().groupby(level=0).std().mean()
     spread.rename('sd_across_pipelines_mean_over_datasets').to_csv(OUT / 'component_spread.csv')
     print(spread.round(4).to_string())
+
+    # article Table 8: sample SD of the eight deltas per dataset and pooled
+    deltas = ['delta_path_length', 'delta_vel_mean', 'delta_vel_std', 'delta_sample_count',
+              'delta_shannon_entropy', 'delta_kl_divergence', 'delta_gini_coeff', 'delta_lz_complexity']
+    sd = pf.groupby('dataset')[deltas].std(ddof=1).reindex(DATASETS)
+    sd.loc['pooled'] = pf[deltas].std(ddof=1)
+    sd.to_csv(OUT / 'delta_sd_by_dataset.csv')
+
+    # article Section 3.4: why the Isolation-Forest deduction exists. Contribution of the
+    # sample-count term (-z_SC / 5) to the equal-dataset score, IF pipelines vs. the others,
+    # and the share of observations in which each outlier method deletes samples.
+    z_sc = -(pf['delta_sample_count'] - pf['delta_sample_count'].mean()) / pf['delta_sample_count'].std(ddof=1) / 5
+    sc_term = z_sc.groupby([pf['pipeline_id'], pf['dataset']]).mean().unstack()[DATASETS].mean(axis=1)
+    is_if = pf.groupby('pipeline_id')['outlier'].first().eq('iforest')
+    total = published['mean_equal_dataset']
+    if_tab = pd.DataFrame({
+        'mean_sample_count_term': [sc_term[is_if].mean(), sc_term[~is_if].mean()],
+        'mean_score_before_deduction': [total[is_if.reindex(total.index)].mean(),
+                                        total[~is_if.reindex(total.index)].mean()],
+        'n_pipelines': [int(is_if.sum()), int((~is_if).sum())]},
+        index=['isolation_forest', 'other_pipelines'])
+    if_tab.to_csv(OUT / 'if_deduction_components.csv')
+    removal_share = (pf['delta_sample_count'] < 0).groupby(pf['outlier']).mean()
+    removal_share.rename('share_of_observations_with_sample_removal').to_csv(OUT / 'sample_removal_by_outlier_method.csv')
+    print(if_tab.round(3).to_string())
+    print(removal_share.round(3).to_string())
 
 
 if __name__ == '__main__':

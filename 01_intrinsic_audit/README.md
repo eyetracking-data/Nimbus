@@ -11,7 +11,7 @@ Corpus-wide intrinsic audit of the 25 NIMBUS pipelines on five public datasets (
 | `code/nimbus_score.py` | Composite index (Eq. 4 of the article): reproduces the published values exactly and writes two comparison variants |
 | `code/metric_effects.py` | Metric-wise stage attribution: η² of within-file ranks per stage and median change per stage option (article Table 6) |
 | `results/results_full_eval/` | Archived audit export: 406 files × 25 pipelines = 10,150 rows, eight metrics before/after |
-| `results/score/` | Output of `nimbus_score.py` |
+| `results/score/` | Output of `nimbus_score.py`: composite index (Table 7, Figure 5), component spread (Section 5.2), SD of the deltas (Table 8), sample-count term and removal shares behind the Isolation-Forest deduction (Section 3.4) |
 | `results/metric_effects/` | Output of `metric_effects.py` |
 | `results/recording_counts.md` | How many recordings the 406 audit files contain (3,833) |
 

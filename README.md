@@ -15,7 +15,7 @@ NIMBUS (*Noise-Informed Metric-Based Upstream Screening*) evaluates 25 represent
 | [`01_intrinsic_audit/`](01_intrinsic_audit) | Corpus-wide intrinsic audit: 406 files with 3,833 recordings from five public datasets; composite index; stage attribution (η²) | Sections 3 and 5 |
 | [`02_reconstruction_benchmark/`](02_reconstruction_benchmark) | Controlled reconstruction benchmark: 100 recordings × 3 masks × 13 signal conditions × 25 pipelines = 97,500 evaluations | Sections 4.3, 6 and 7 |
 | [`03_synthetic_ground_truth/`](03_synthetic_ground_truth) | Synthetic ground-truth evaluation: 1,760 simulated recordings with known true gaze; index variants M0–M7; pipeline runtime | Sections 3.2, 4.4 and 8, Supplementary Material |
-| [`04_figures/`](04_figures) | Scripts that regenerate the data figures of the article from the folders above | all figures |
+| [`04_figures/`](04_figures) | Scripts that regenerate the figures of the article from the folders above | all figures |
 
 ## Quick start
 
@@ -40,6 +40,31 @@ cd 04_figures/scripts && python make_figures.py && python make_fig12_final.py
 ```
 
 All scripts reproduce the stored tables and figures exactly. Python 3.11 was used.
+
+## Where to find each result of the article
+
+| Article | Result file | Produced by |
+|---|---|---|
+| Table 3 (recordings per audit file) | `01_intrinsic_audit/results/recording_counts.md` | — |
+| Table 6 (stage attribution, audit) | `01_intrinsic_audit/results/metric_effects/eta2_by_stage.csv`, `median_change_by_option.csv` | `01_intrinsic_audit/code/metric_effects.py` |
+| Table 7, Figure 5 (composite index) | `01_intrinsic_audit/results/score/score_as_published.csv` | `01_intrinsic_audit/code/nimbus_score.py` |
+| Section 3.4 (Isolation-Forest deduction) | `01_intrinsic_audit/results/score/if_deduction_components.csv`, `sample_removal_by_outlier_method.csv` | `01_intrinsic_audit/code/nimbus_score.py` |
+| Table 8 (SD of the deltas) | `01_intrinsic_audit/results/score/delta_sd_by_dataset.csv` | `01_intrinsic_audit/code/nimbus_score.py` |
+| Section 5.2 (component spread) | `01_intrinsic_audit/results/score/component_spread.csv` | `01_intrinsic_audit/code/nimbus_score.py` |
+| Section 3.2, Figure 2 (selection of the 25 pipelines) | `01_intrinsic_audit/code/pipelines_25.csv` | `01_intrinsic_audit/code/select_pipelines.py` |
+| Figure 6, Table 9 (metric–RMSE association) | `02_reconstruction_benchmark/results/tables/paper_metric_rmse_correlation_equal_dataset_medians_xy020.csv`, `paper_all_metric_rmse_correlations_by_dataset_mask_condition.csv` | `02_reconstruction_benchmark/notebooks/02_statistical_analysis_20x5_executed.ipynb` |
+| Figure 7 (RMSE change) | `02_reconstruction_benchmark/results/tables/paper_pipeline_rmse_relative_change_by_dataset_and_perturbation_xy020.csv` | same notebook |
+| Figure 8 (rank stability) | `02_reconstruction_benchmark/results/tables/09_ranking_stability_aggregated.csv` | same notebook |
+| Figure 9, Table 10 (pipeline ranks and profiles) | `02_reconstruction_benchmark/additional_analyses/out/pipeline_profile.csv` | `02_reconstruction_benchmark/additional_analyses/additional_analyses.py` |
+| Section 7.3 (decisive stage, η²) | `02_reconstruction_benchmark/additional_analyses/out/stage_attribution.csv` | same script |
+| Section 5.1 (normalisation share of ΔGini) | `02_reconstruction_benchmark/additional_analyses/out/normalisation_share.csv` | same script |
+| Table 11, Figure 10 (index variants vs. truth) | `03_synthetic_ground_truth/results/table_B_variants.csv`, `table_B_variants_by_kind.csv`, `table_B_bootstrap.csv` | `03_synthetic_ground_truth/eval_v3.py` |
+| Section 8 (single metrics vs. truth) | `03_synthetic_ground_truth/results/table_C_metric_truth_rho.csv` | `03_synthetic_ground_truth/eval_v3.py` |
+| Section 3.2 (runtime) | `03_synthetic_ground_truth/results/table_D_runtime.csv` | `03_synthetic_ground_truth/runtime_benchmark.py` |
+| Supplementary Table S1, Figure S1 | `03_synthetic_ground_truth/results/table_A_pipelines_overall.csv`, `figures/v3_pipeline_ranks_by_kind.pdf` | `eval_v3.py`, `figures_v3.py` |
+| All figures | `04_figures/output/` | see [`04_figures/README.md`](04_figures/README.md) |
+
+Tables 1, 2, 4, 5 and 12 describe the method and contain no computed values.
 
 ## Data
 
