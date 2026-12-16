@@ -1,0 +1,3 @@
+,mean_sample_count_term,mean_score_before_deduction,n_pipelines
+isolation_forest,0.1907310192316449,0.34983011571805855,7
+other_pipelines,-0.04514980633515026,0.10453827081976456,18

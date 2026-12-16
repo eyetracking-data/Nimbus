@@ -1,0 +1,5 @@
+outlier,share_of_observations_with_sample_removal
+delete,0.0
+iforest,0.9778325123152709
+winsorize,0.0
+zscore,0.5985221674876847

@@ -57,7 +57,7 @@ Evaluation on the test scenes uses four quantities:
 
 ## Main results (`results/table_B_variants.csv`, test scenes, median ρ; higher = better)
 
-Each version of the index serves a different quality goal. The version of the conference paper (M0) agrees with **completeness** (coverage) and recommends pipelines that keep the recording complete, mainly by imputation. The modified versions recommend pipelines with low **positional error**, high precision and good event detection, at the cost of completeness.
+Each version of the index serves a different quality goal. The version of the conference paper (M0) agrees with **completeness** (coverage) and recommends pipelines that keep the recording complete, mainly by imputation. The modified versions recommend pipelines with low **positional error**, high precision and good event detection, at the cost of completeness under the imputation methods of the search space (mean, KNN, LOCF). Linear interpolation (P00) returns complete outputs with an RMSE close to the deletion pipelines, so completeness itself need not raise positional error.
 
 | Variant | ρ Coverage | ρ RMSE [95 % CI] | ρ Accuracy | ρ Precision | ρ Saccade F1 | Regret RMSE | Regret Acc. | > Median |
 |---|---|---|---|---|---|---|---|---|
@@ -68,7 +68,7 @@ Each version of the index serves a different quality goal. The version of the co
 | M4 + fixed bins | 0.57 | −0.28 | −0.42 | −0.11 | −0.10 | 66 % | 24 % | 74 % |
 | M5 + relative, within recording | 0.41 | 0.23 | −0.01 | 0.56 | 0.66 | 40 % | 16 % | 95 % |
 | M6 + entropy reversed | 0.09 | 0.38 | 0.21 | 0.75 | 0.84 | 38 % | 13 % | 90 % |
-| M7 + learned orientation | −0.39 | **0.64** [0.61, 0.67] | **0.33** | **0.86** | 0.82 | 2.5 % | 11.5 % | **98 %** |
+| M7 + condition-aware orientation | −0.39 | **0.64** [0.61, 0.67] | **0.33** | **0.86** | 0.82 | 2.5 % | 11.5 % | **98 %** |
 | Path length only | −0.23 | 0.55 | 0.26 | 0.84 | **0.89** | 2.0 % | 11.4 % | 97 % |
 | Random choice | – | – | – | – | – | 137 % | 20 % | 48 % |
 | Interpolation only (P00) | – | – | – | – | – | 8 % | 4 % | 90 % |
