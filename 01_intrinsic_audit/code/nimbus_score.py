@@ -16,7 +16,9 @@ Score as published:
   4. Q_d(p) = mean over recordings of dataset d
   5. Qbar(p) = mean of the five dataset scores (equal dataset weights)
   6. Q_adj(p) = Qbar(p) - 0.2 * [p uses Isolation Forest]
-     NOTE: study-specific heuristic deduction contained in the published values.
+     NOTE: study-specific heuristic contained in the published values. It offsets
+     the reward that -z_SC gives Isolation Forest for removing a fixed 1 % of the
+     samples in almost every recording (article Section 3.4).
 
 Additional variants are written for transparency (not used in the ADBIS paper):
   * sc_penalised:            +z_SC instead of -z_SC, with the 0.2 deduction
