@@ -25,3 +25,5 @@ python make_fig12_final.py    # Figures 1 and 2
 `make_fig12.py`, `make_fig12_v2.py`, and `make_fig12_v3.py` are helper modules imported by `make_fig12_final.py`. Run on their own, they produce the earlier design drafts.
 
 All figures use DejaVu Sans and the width of the Elsevier `cas-sc` text block (165 mm).
+
+**Colour convention.** All heat maps (Figures 6, 7, 9, 10 and S1) use the same blue, cream and red: red marks the direction of higher reconstruction error, blue that of lower error, and cream the neutral value.

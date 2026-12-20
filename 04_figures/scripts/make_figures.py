@@ -55,9 +55,12 @@ MET_NAMES = ['Path length', 'Mean velocity', 'Velocity SD', 'Sample count',
              'Shannon entropy', 'KL divergence', 'Gini coefficient', 'Lempel–Ziv']
 PIDS = [f'P{i:02}' for i in range(1, 26)]
 REC = PIDS[6:]                                   # reconstruction-capable P07-P25
-CORR = LinearSegmentedColormap.from_list('signed', ['#28627B', '#FAF9F6', RUST], N=256)
-ERR = LinearSegmentedColormap.from_list('error', ['#F6F3EC', '#D7B899', '#A45846'], N=256)
-RANK = LinearSegmentedColormap.from_list('rank', ['#F1F1EF', '#D2AAA5', RUST], N=256)
+# Colour convention for all heat maps of the article (also figures_v3.py):
+# red = towards higher reconstruction error, blue = towards lower error, cream = neutral.
+CREAM = '#F4F1EC'
+CORR = LinearSegmentedColormap.from_list('signed', [BLUE, CREAM, RUST], N=256)   # rho(dM, RMSE)
+ERR = LinearSegmentedColormap.from_list('error', [CREAM, RUST], N=256)          # RMSE increase
+RANK = LinearSegmentedColormap.from_list('rank', [BLUE, CREAM, RUST], N=256)     # 1 = lowest RMSE
 MM = 1 / 25.4
 
 
@@ -181,7 +184,7 @@ ax.set_yticklabels(STATE_NAMES)
 ax.tick_params(length=0, pad=3)
 for sp in ax.spines.values():
     sp.set_visible(False)
-heat_text(ax, arr, lambda v: f'{v:+.1f}%', lambda v: v > 150)
+heat_text(ax, arr, lambda v: f'{v:+.1f}%', lambda v: v > 140)
 cax = f.add_axes([.875, .17, .012, .78])
 cb = f.colorbar(mesh, cax=cax, ticks=[0, 100, 200])
 cb.outline.set_visible(False)
@@ -229,7 +232,7 @@ for i, (st, sev, title) in enumerate([('original', 0., '(a) Masked baseline'),
     ax.set_title(title, loc='left', pad=5)
     for sp in ax.spines.values():
         sp.set_visible(False)
-    heat_text(ax, arr, lambda v: f'{v:.0f}' if v == int(v) else f'{v:.1f}', lambda v: v > 12)
+    heat_text(ax, arr, lambda v: f'{v:.0f}' if v == int(v) else f'{v:.1f}', lambda v: v < 4 or v > 16)
     for p in ['P14', 'P15']:
         ax.add_patch(Rectangle((0, REC.index(p)), 5, 1, fill=False, edgecolor=INK, linewidth=.9))
 cax = f.add_axes([.905, .16, .012, .76])
