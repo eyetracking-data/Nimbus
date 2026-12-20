@@ -9,6 +9,8 @@ HERE = Path(__file__).resolve().parent; R = HERE / 'results'; F = HERE / 'figure
 plt.rcParams.update({'font.family': 'DejaVu Sans', 'font.size': 7.5, 'axes.titlesize': 8,
                      'axes.linewidth': 0.6, 'savefig.dpi': 300})
 BLUE, ORANGE, RUST = '#356A85', '#BC7845', '#A24D47'
+# Same colour convention as 04_figures/scripts/make_figures.py:
+# blue = towards lower error, red = towards higher error, cream = neutral.
 DIV = LinearSegmentedColormap.from_list('div', [RUST, '#F4F1EC', BLUE])
 SEQ = LinearSegmentedColormap.from_list('seq', [BLUE, '#F4F1EC', RUST])
 KLAB = {'baseline': 'Baseline', 'noise': 'Noise', 'spikes': 'Spikes', 'blinks': 'Blinks',
