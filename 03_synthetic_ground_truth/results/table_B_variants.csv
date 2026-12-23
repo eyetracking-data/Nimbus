@@ -1,5 +1,5 @@
 variant,rho RMSE,rho Accuracy,rho Precision,rho Saccade F1,rho Coverage,Regret RMSE %,Regret accuracy %,Better than median
-M0 basic index,-0.137,-0.333,-0.263,-0.291,0.468,88.502,23.117,0.388
+M0 audit version,-0.137,-0.333,-0.263,-0.291,0.468,88.502,23.117,0.388
 M1 + SC penalised,-0.248,-0.368,-0.298,-0.295,0.615,182.505,25.842,0.234
 M2 + no IF deduction,-0.448,-0.469,-0.454,-0.503,0.323,185.346,25.413,0.225
 M3 + native coordinates,-0.233,-0.296,0.019,0.006,0.481,60.175,21.832,0.697

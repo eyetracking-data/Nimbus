@@ -20,7 +20,7 @@ article complements it.
 * 16 scenes per profile (0–7 development, 8–15 test) → 1,760 recordings × (25 pipelines + P00 + RAW)
 * truth dimensions: RMSE, accuracy (median fixation offset), precision (RMS sample-to-sample within
   fixations), saccade F1 (I-VT, 30 °/s), coverage
-* index variants M0–M7 (cumulative modifications of the basic index) and the path-length-only reference""")
+* index variants M0–M7 (cumulative modifications of the audit version M0) and the path-length-only reference""")
 code("""import pandas as pd, numpy as np, matplotlib.pyplot as plt
 from pathlib import Path
 import synth_v3 as V, eval_v3 as E, figures_v3 as FG

@@ -1,4 +1,4 @@
-"""NIMBUS composite screening score (ADBIS 2026), reconstructed and verified.
+"""NIMBUS composite index (audit version M0, as in ADBIS 2026), reconstructed and verified.
 
 The GitHub notebook (nimbus.ipynb) computes the eight before/after metrics but
 does not contain the composite-score computation. This script reproduces the

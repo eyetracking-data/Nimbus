@@ -8,7 +8,7 @@ The scripts regenerate the figures of the article from the data in the other fol
 | Figure 2 (balanced maximin selection) | `output/fig2_hamming.pdf` | `scripts/make_fig12_final.py` |
 | Figure 3 (evaluation workflow) | drawn in LaTeX (TikZ) in the manuscript | — |
 | Figure 4 (Gini and Lempel–Ziv effects) | `output/gini_lz.pdf` | `scripts/make_figures.py` |
-| Figure 5 (screening scores) | `output/screening_score.pdf` | `scripts/make_figures.py` |
+| Figure 5 (composite index) | `output/screening_score.pdf` | `scripts/make_figures.py` |
 | Figure 6 (metric–RMSE association) | `output/metrik_rmse_korrelationen.pdf` | `scripts/make_figures.py` |
 | Figure 7 (RMSE change under disturbances) | `output/rmse_aenderungen.pdf` | `scripts/make_figures.py` |
 | Figure 8 (rank stability) | `output/rangstabilitaet.pdf` | `scripts/make_figures.py` |

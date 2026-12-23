@@ -99,7 +99,7 @@ rnk = pd.read_csv(EXT / 'data' / 'ranking_per_recording.csv.gz')
 cor = pd.read_csv(EXT / 'results' / 'tables' /
                   'paper_all_metric_rmse_correlations_by_dataset_mask_condition.csv')
 
-# ------------------------------------------- 1 screening score (ADBIS) ----
+# ------------------------------------------- 1 composite index (audit) ----
 s = score.sort_values('adjusted', ascending=False)
 f = fig(165, 55)
 ax = f.add_axes([.075, .27, .915, .60])
@@ -109,10 +109,10 @@ ax.bar(x[is_if], s['mean_equal_dataset'][is_if], width=.68, facecolor='none',
        edgecolor=BLUE, linewidth=.7, linestyle=(0, (2, 1.5)), zorder=2)
 ax.bar(x, s['adjusted'], width=.68, color=np.where(is_if, ORANGE, BLUE), zorder=3)
 ax.axhline(0, color=INK, lw=.6)
-ax.set(xticks=x, xlim=(-.7, len(s) - .3), ylabel='Screening score')
+ax.set(xticks=x, xlim=(-.7, len(s) - .3), ylabel='Composite index')
 ax.set_xticklabels(s.index, rotation=90)
 clean(ax)
-ax.legend(handles=[Patch(color=BLUE, label='Score (no Isolation Forest)'),
+ax.legend(handles=[Patch(color=BLUE, label='No Isolation Forest'),
                    Patch(color=ORANGE, label='Isolation Forest, after 0.2 deduction'),
                    Patch(facecolor='none', edgecolor=BLUE, linestyle=(0, (2, 1.5)),
                          label='Isolation Forest, before deduction')],
