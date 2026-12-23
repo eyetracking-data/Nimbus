@@ -80,7 +80,7 @@ def variants(d):
         return (-z_hist(old['PL'], 'PL') - z_hist(old['VM'], 'VM') - z_hist(old['VS'], 'VS')
                 + sc * z_hist(old['N'], 'N') + z_hist(old['H'], 'H')) / 5
     Sx = {}
-    Sx['M0 basic index'] = hist(-1) - 0.2 * IF
+    Sx['M0 audit version'] = hist(-1) - 0.2 * IF
     Sx['M1 + SC penalised'] = hist(+1) - 0.2 * IF
     Sx['M2 + no IF deduction'] = hist(+1)
     Sx['M3 + native coordinates'] = (-z_dev(nat['PL']) - z_dev(nat['VM']) - z_dev(nat['VS']) + z_dev(nat['N']) + z_dev(Hself)) / 5

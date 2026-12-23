@@ -39,7 +39,7 @@ Accuracy is the distance to the *true* gaze position. Recorded data contain only
 * **Saccade F1**: I-VT at 30 °/s against the true labels. Microsaccades and PSO are excluded.
 
 ## Index variants (`eval_v3.py`, cumulative)
-* **M0**: basic index, Eq. 4 of the article and the index of the conference paper (sample count rewarded, −0.2 for Isolation Forest, pooled z-standardisation with the audit means and SDs from `historical_score_calibration.json`).
+* **M0**: audit version, Eq. 4 of the article and the index of the conference paper (sample count rewarded, −0.2 for Isolation Forest, pooled z-standardisation with the audit means and SDs from `historical_score_calibration.json`).
 * **M1**: M0 + sample count penalised.
 * **M2**: M1 without the Isolation-Forest deduction.
 * **M3**: M2 with native coordinates.
@@ -57,11 +57,11 @@ Evaluation on the test scenes uses four quantities:
 
 ## Main results (`results/table_B_variants.csv`, test scenes, median ρ; higher = better)
 
-Each version of the index serves a different quality goal. The basic index (M0) agrees with **completeness** (coverage) and recommends pipelines that keep the recording complete, mainly by imputation. The modified versions recommend pipelines with low **positional error**, high precision and good event detection, at the cost of completeness under the imputation methods of the search space (mean, KNN, LOCF). Linear interpolation (P00) returns complete outputs with an RMSE close to the deletion pipelines, so completeness itself need not raise positional error.
+Each variant of the index serves a different quality goal. The audit version (M0) agrees with **completeness** (coverage) and recommends pipelines that keep the recording complete, mainly by imputation. The modified variants recommend pipelines with low **positional error**, high precision and good event detection, at the cost of completeness under the imputation methods of the search space (mean, KNN, LOCF). Linear interpolation (P00) returns complete outputs with an RMSE close to the deletion pipelines, so completeness itself need not raise positional error.
 
 | Variant | ρ Coverage | ρ RMSE [95 % CI] | ρ Accuracy | ρ Precision | ρ Saccade F1 | Regret RMSE | Regret Acc. | > Median |
 |---|---|---|---|---|---|---|---|---|
-| M0 basic index | 0.47 | −0.14 [−0.17, −0.10] | −0.33 | −0.26 | −0.29 | 89 % | 23 % | 39 % |
+| M0 audit version | 0.47 | −0.14 [−0.17, −0.10] | −0.33 | −0.26 | −0.29 | 89 % | 23 % | 39 % |
 | M1 + SC penalised | **0.62** | −0.25 | −0.37 | −0.30 | −0.30 | 183 % | 26 % | 23 % |
 | M2 + no IF deduction | 0.32 | −0.45 | −0.47 | −0.45 | −0.50 | 185 % | 25 % | 22 % |
 | M3 + native coordinates | 0.48 | −0.23 | −0.30 | 0.02 | 0.01 | 60 % | 22 % | 70 % |
